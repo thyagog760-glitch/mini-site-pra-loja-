@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Loja</title>
+<style>
+   body{
+      font-family: Arial;
+      padding: 20px;
+    }
+
+    #produtos{
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card{
+      border: 1px solid #ccc;
+      padding: 10px;
+      width: 200px;
+      border-radius: 10px;
+    }
+
+    button{
+      width: 100%;
+      padding: 10px;
+      cursor: pointer;
+    }
+
+</style>
+  
+</head>
+<body>
+  <h1> foot pé </h1>
+
+  <div id="produtos"></div> 
+  
+ 
+  <script>
+
+  let caixa = [
+    {
+      nome: "camisa",
+      preco: 90
+    },
+
+    {
+      nome: "boné",
+      preco: 50
+    },
+    {
+      nome: "tênis",
+      preco: 10
+    }
+  ]
+
+  let vcaixa = document.getElementById("produtos")
+
+  caixa.forEach((item) =>{
+
+    vcaixa.innerHTML += `
+    <div class="card">
+      <h1>${item.nome}</h1>
+
+      <p>${item.preco}<p>
+
+      <button>adicionar</button>
+
+    </div>
+    `
+  })
+
+  
+  </script>
+</body>
+</html>
